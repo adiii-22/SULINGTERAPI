@@ -66,6 +66,7 @@
     .hero::after { content: "♫"; position: absolute; right: 11%; top: 48px; color: rgba(8,120,59,.24); font-size: 100px; z-index: -1; }
     .hero-content { max-width: 960px; padding-block: 76px; }
     .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--green); font-weight: 800; font-size: 15px; }
+    a.eyebrow:hover { text-decoration: underline; text-underline-offset: 4px; }
     h1 { margin: 14px 0; color: var(--green-dark); font-size: clamp(3.6rem, 9vw, 6.8rem); line-height: 1.04; letter-spacing: -.04em; }
     h1 span { color: var(--green); }
     .hero p { max-width: 600px; margin: 0 0 20px; font-size: clamp(0.95rem, 1.6vw, 1.1rem); }
@@ -119,6 +120,8 @@
     .footer-brand { font-size: 18px; font-weight: 800; }
     .footer-brand small { display: block; font-size: 13px; font-weight: 500; opacity: .8; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; }
+    .footer-links a { font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+    .footer-links a:hover { opacity: .85; }
     .copyright { margin-top: 26px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.18); font-size: 12px; opacity: .75; text-align: center; }
     .bottom-nav { display: none; }
     .wa-float {
@@ -199,7 +202,7 @@
     <section class="hero" id="beranda">
       <div class="container">
         <div class="hero-content">
-          <div class="eyebrow">♫ Musik alami • Suasana menenangkan</div>
+          <a class="eyebrow" href="https://bookoffice.id/2026/06/15/seniman-musik-agus-budi-nugroho-ciptakan-suling-lubang-tiga-untuk-terapi-kesehatan/" target="_blank" rel="noopener">Tentang Suling Terapi - Agus Patub BN ↗</a>
           <h1>Kelas <span>Seruling Terapi</span></h1>
           <p>Manfaat mengurangi keluhan Asma,<br>Vertigo dan Asam Lambung</p>
           <ul class="hero-highlights">
@@ -232,6 +235,15 @@
           </div>
           <div class="media-slot">
             <img src="images/foto-4.jpg" alt="Dokumentasi kegiatan musik terapi seruling bambu 4" loading="lazy">
+          </div>
+          <div class="media-slot">
+            <img src="images/foto-5.jpg" alt="Dokumentasi kegiatan musik terapi seruling bambu 5" loading="lazy">
+          </div>
+          <div class="media-slot">
+            <img src="images/foto-6.jpg" alt="Dokumentasi kegiatan musik terapi seruling bambu 6" loading="lazy">
+          </div>
+          <div class="media-slot">
+            <img src="images/foto-7.jpg" alt="Dokumentasi kegiatan musik terapi seruling bambu 7" loading="lazy">
           </div>
         </div>
         <div class="video-grid" aria-label="Galeri video kegiatan">
@@ -291,6 +303,9 @@
     <div class="container">
       <div class="footer-inner">
         <div class="footer-brand">Musik Terapi Seruling Bambu<small>Kampung Flory , Sleman, Yogyakarta</small></div>
+        <div class="footer-links">
+          <a href="https://bookoffice.id/2026/06/15/seniman-musik-agus-budi-nugroho-ciptakan-suling-lubang-tiga-untuk-terapi-kesehatan/" target="_blank" rel="noopener">Tentang Suling Terapi - Agus Patub BN ↗</a>
+        </div>
       </div>
       <div class="copyright">© <span id="year"></span> Musik Terapi Seruling Bambu. Semua hak dilindungi.</div>
     </div>
